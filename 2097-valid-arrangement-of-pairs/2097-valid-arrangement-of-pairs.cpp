@@ -1,63 +1,49 @@
 class Solution {
 public:
-    unordered_map<int, vector<int>> adj;
-    unordered_map<int, int> deg;
-    inline void build_graph(vector<vector<int>>& pairs){
-        for(auto& edge: pairs){
-            int start=edge[0], end=edge[1];
-            adj[start].push_back(end);
-            deg[start]++;
-            deg[end]--;
-        }
-    }
+    vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
+        unordered_map<int, deque<int>> adjacencyMatrix;
+        unordered_map<int, int> inDegree, outDegree;
 
-    vector<int> rpath;
-    inline void euler(int i){
-        vector<int> stk={i};
-        while(!stk.empty()){
-            i = stk.back();
-            if(adj[i].empty()){
-                rpath.push_back(i);
-                stk.pop_back();
-            } 
-            else {
-                int j=adj[i].back();
-                adj[i].pop_back();
-                stk.push_back(j);
+        for (const auto& pair : pairs) {
+            int start = pair[0], end = pair[1];
+            adjacencyMatrix[start].push_back(end);
+            outDegree[start]++;
+            inDegree[end]++;
+        }
+
+        vector<int> result;
+
+        function<void(int)> visit = [&](int node) {
+            while (!adjacencyMatrix[node].empty()) {
+                int nextNode = adjacencyMatrix[node].front();
+                adjacencyMatrix[node].pop_front();
+                visit(nextNode);
+            }
+            result.push_back(node);
+        };
+
+        int startNode = -1;
+        for (const auto& entry : outDegree) {
+            int node = entry.first;
+            if (outDegree[node] == inDegree[node] + 1) {
+                startNode = node;
+                break;
             }
         }
-    }
 
-    vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
-        const int e = pairs.size();
-        adj.reserve(e);
-        deg.reserve(e);
-    
-        build_graph(pairs);
-
-        int i0=deg.begin()->first;
-        for (auto& [v, d]: deg){
-            if (d == 1){
-                i0=v;
-                break;
-            } 
+        if (startNode == -1) {
+            startNode = pairs[0][0];
         }
 
-        euler(i0);
+        visit(startNode);
 
-        vector<vector<int>> ans;
-        ans.reserve(e);
+        reverse(result.begin(), result.end());
 
-        for (int i=rpath.size()-2; i>=0; i--) 
-            ans.push_back({rpath[i+1], rpath[i]});
+        vector<vector<int>> pairedResult;
+        for (int i = 1; i < result.size(); ++i) {
+            pairedResult.push_back({result[i - 1], result[i]});
+        }
 
-        return ans;
+        return pairedResult;
     }
 };
-
-auto init = []() {
-    ios::sync_with_stdio(0);
-    cin.tie(0);
-    cout.tie(0);
-    return 'c';
-}();
