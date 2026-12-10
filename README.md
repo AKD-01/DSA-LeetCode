@@ -74,6 +74,7 @@ C++ solutions to over 500 LeetCode problems, perfect for preparing for any codin
 | [2213-longest-substring-of-one-repeating-character](https://github.com/AKD-01/DSA-LeetCode/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/AKD-01/DSA-LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AKD-01/DSA-LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2295-replace-elements-in-an-array](https://github.com/AKD-01/DSA-LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/AKD-01/DSA-LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AKD-01/DSA-LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/AKD-01/DSA-LeetCode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
@@ -346,6 +347,7 @@ C++ solutions to over 500 LeetCode problems, perfect for preparing for any codin
 | [2075-decode-the-slanted-ciphertext](https://github.com/AKD-01/DSA-LeetCode/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AKD-01/DSA-LeetCode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AKD-01/DSA-LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/AKD-01/DSA-LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2751-robot-collisions](https://github.com/AKD-01/DSA-LeetCode/tree/main/2751-robot-collisions/) | Hard |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/AKD-01/DSA-LeetCode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AKD-01/DSA-LeetCode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
@@ -441,6 +443,7 @@ C++ solutions to over 500 LeetCode problems, perfect for preparing for any codin
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AKD-01/DSA-LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/AKD-01/DSA-LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/AKD-01/DSA-LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/AKD-01/DSA-LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/AKD-01/DSA-LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2540-minimum-common-value](https://github.com/AKD-01/DSA-LeetCode/tree/main/2540-minimum-common-value/) | Easy |
 | [2615-sum-of-distances](https://github.com/AKD-01/DSA-LeetCode/tree/main/2615-sum-of-distances/) | Medium |
