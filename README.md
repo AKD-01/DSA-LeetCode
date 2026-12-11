@@ -329,6 +329,7 @@ C++ solutions to over 500 LeetCode problems, perfect for preparing for any codin
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/AKD-01/DSA-LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/AKD-01/DSA-LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/AKD-01/DSA-LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/AKD-01/DSA-LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -773,6 +774,7 @@ C++ solutions to over 500 LeetCode problems, perfect for preparing for any codin
 | [3643-flip-square-submatrix-vertically](https://github.com/AKD-01/DSA-LeetCode/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/AKD-01/DSA-LeetCode/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AKD-01/DSA-LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/AKD-01/DSA-LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
