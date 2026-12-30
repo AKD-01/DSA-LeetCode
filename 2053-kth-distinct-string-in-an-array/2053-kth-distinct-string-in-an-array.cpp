@@ -1,15 +1,30 @@
 class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
-       unordered_map < string ,int> mp;
-        int cnt = 0;
-        for(string ch : arr){
-            mp[ch]++;
+        int n = arr.size();
+        vector<string> distinctStrings;
+
+        for (int i = 0; i < n; i++) {
+            string currentString = arr[i];
+            bool isDistinct = true;
+
+            for (int j = 0; j < n; j++) {
+                if (j == i) continue;  
+                if (arr[j] == currentString) {
+                    isDistinct = false;
+                    break;
+                }
+            }
+
+            if (isDistinct) {
+                distinctStrings.push_back(currentString);
+            }
         }
-        for(string ch:arr){
-            if(mp[ch] == 1) cnt++;
-            if(cnt == k) return ch;
+
+        if (distinctStrings.size() < k) {
+            return "";
         }
-        return ""; 
+
+        return distinctStrings[k - 1];
     }
 };
