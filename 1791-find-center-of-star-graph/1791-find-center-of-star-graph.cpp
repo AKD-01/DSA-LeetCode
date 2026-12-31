@@ -1,6 +1,22 @@
 class Solution {
 public:
-    int findCenter(vector<vector<int>>& e) {
-               return e[0][0] == e[1][0] || e[0][0] == e[1][1] ? e[0][0] : e[0][1]; 
+    int findCenter(vector<vector<int>>& edges) {
+        unordered_map<int, int> degree;
+
+        for (vector<int> edge : edges) {
+            degree[edge[0]]++;
+            degree[edge[1]]++;
+        }
+
+        for (pair<int, int> nodes : degree) {
+            int node = nodes.first;
+            int nodeDegree = nodes.second;
+
+            if (nodeDegree == edges.size()) {
+                return node;
+            }
+        }
+
+        return -1;
     }
 };
